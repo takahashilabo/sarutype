@@ -1,0 +1,13 @@
+[project]
+name = "sarutype"
+version = "0.1.0"
+description = "Terminal typing speed test inspired by Monkeytype"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+sarutype = "sarutype:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
